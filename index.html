@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Self Realization Fellowship Pte. Ltd. | Events & Training</title>
+  <meta name="description" content="Self Realization Fellowship — Empowering minds and nurturing growth through professional training, NLP coaching, and transformative events across Singapore and Vietnam." />
+  <meta name="keywords" content="self realization, NLP training, coaching, events, Singapore, Vietnam, professional development" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/index.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Header -->
+    <header id="site-header" class="site-header">
+      <div class="header-container">
+        <a href="/" class="logo" id="logo-link">
+          <span class="logo-icon">✦</span>
+          <span class="logo-text">Self Realization<span class="logo-sub">Fellowship</span></span>
+        </a>
+        <nav class="main-nav" id="main-nav">
+          <ul class="nav-list">
+            <li><a href="/" class="nav-link" data-page="home">Home</a></li>
+            <li><a href="/about" class="nav-link" data-page="about">About Us</a></li>
+            <li class="has-dropdown">
+              <a href="/training" class="nav-link" data-page="training">Training <svg class="dropdown-arrow" width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <ul class="dropdown-menu" id="training-dropdown">
+                <li><a href="https://selfrealization.sg/effective-nlp-communication/">Effective NLP Communication</a></li>
+                <li><a href="https://selfrealization.sg/building-mental-emotional-resilience-for-professional-excellence/">Building Mental & Emotional Resilience</a></li>
+                <li><a href="https://selfrealization.sg/coaching-to-build-ownership-and-drive-performance/">Coaching to Build Ownership</a></li>
+                <li><a href="https://selfrealization.sg/team-dynamics-analysis-certification/">Team Dynamics Analysis Certification</a></li>
+                <li><a href="https://selfrealization.sg/reflexive-practice-for-personal-effectiveness/">Reflexive Practice for Personal Effectiveness</a></li>
+              </ul>
+            </li>
+            <li><a href="/events" class="nav-link" data-page="events">Events</a></li>
+            <li><a href="/contact" class="nav-link nav-link--cta" data-page="contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Page Content -->
+    <main id="page-content"></main>
+
+    <!-- Footer -->
+    <footer id="site-footer" class="site-footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a href="/" class="logo footer-logo">
+              <span class="logo-icon">✦</span>
+              <span class="logo-text">Self Realization<span class="logo-sub">Fellowship</span></span>
+            </a>
+            <p class="footer-tagline">Empowering Minds, Nurturing Souls. Guiding individuals on a transformative journey of self-discovery and professional growth.</p>
+          </div>
+          <div class="footer-links-group">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="/" data-page="home">Home</a></li>
+              <li><a href="/about" data-page="about">About Us</a></li>
+              <li><a href="/training" data-page="training">Training</a></li>
+              <li><a href="/events" data-page="events">Events</a></li>
+              <li><a href="/contact" data-page="contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-group">
+            <h4>Training Programs</h4>
+            <ul>
+              <li><a href="https://selfrealization.sg/effective-nlp-communication/">Effective NLP Communication</a></li>
+              <li><a href="https://selfrealization.sg/building-mental-emotional-resilience-for-professional-excellence/">Mental & Emotional Resilience</a></li>
+              <li><a href="https://selfrealization.sg/coaching-to-build-ownership-and-drive-performance/">Coaching to Build Ownership</a></li>
+              <li><a href="https://selfrealization.sg/team-dynamics-analysis-certification/">Team Dynamics Certification</a></li>
+              <li><a href="https://selfrealization.sg/reflexive-practice-for-personal-effectiveness/">Reflexive Practice</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-group">
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="mailto:contact@selfrealization.sg">contact@selfrealization.sg</a></li>
+              <li><a href="/contact" data-page="contact">Send us a message</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>Copyright © 2021 – 2026 Self Realization Fellowship Pte. Ltd. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
